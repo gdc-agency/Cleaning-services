@@ -1,7 +1,8 @@
 /* eslint-disable react/prop-types */
 import { Link } from "react-router-dom";
 import { IoHome } from "react-icons/io5";
-import breadCampShape from "/images/breatcome-shape.png";
+
+const breadCampShape = "/images/breatcome-shape.png";
 
 const Breadcamp = ({
   breadCampTitle,

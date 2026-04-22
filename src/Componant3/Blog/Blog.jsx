@@ -1,9 +1,10 @@
 /* eslint-disable no-unused-vars */
 import { FaArrowRightLong } from "react-icons/fa6";
-import blogThumb from "/images/blog-thumb4.png";
-import blogThumb2 from "/images/blog-thumb5.png";
-import blogThumb3 from "/images/blog-thumb6.png";
 import BlogCard from "./BlogCard";
+
+const blogThumb = "/images/blog-thumb4.png";
+const blogThumb2 = "/images/blog-thumb5.png";
+const blogThumb3 = "/images/blog-thumb6.png";
 
 const blogData = [
   {

@@ -1,6 +1,7 @@
 import Appoinment from "./Appoinment";
 import ServiceMain from "./ServiceMain";
-import serviceShape from "/images/service-shape-1.png";
+
+const serviceShape = "/images/service-shape-1.png";
 
 const Service = () => {
   return (

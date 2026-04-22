@@ -1,11 +1,12 @@
 /* eslint-disable no-unused-vars */
 import { FaArrowRightLong, FaCheck } from "react-icons/fa6";
-import serviceThumb from "/images/service-thumb.png";
-import serviceIcon from "/images/service-icon7.png";
-import serviceIcon2 from "/images/service-icon8.png";
-import serviceIcon3 from "/images/service-icon9.png";
-import serviceIcon4 from "/images/service-icon10.png";
 import ServiceCard from "./ServiceCard";
+
+const serviceThumb = "/images/service-thumb.png";
+const serviceIcon = "/images/service-icon7.png";
+const serviceIcon2 = "/images/service-icon8.png";
+const serviceIcon3 = "/images/service-icon9.png";
+const serviceIcon4 = "/images/service-icon10.png";
 
 const serviceData = [
   {

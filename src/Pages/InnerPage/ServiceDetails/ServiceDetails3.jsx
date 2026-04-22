@@ -1,11 +1,5 @@
 import { Link } from "react-router-dom";
 import Breadcamp from "../../../Shared/Breadcamp/Breadcamp";
-import wedgetIcon from "/images/widget-icon.png";
-import projectDetailsIcon from "/images/sidber-icon.png";
-import projectDetailsIcon2 from "/images/sidber-icon2.png";
-import projectDetailsThumb from "/images/sidber-thumb.png";
-import compareImg from "/images/sidber-img2.png";
-import compareImg2 from "/images/sidber-img.png";
 import {
   FaArrowRight,
   FaArrowRightLong,
@@ -16,6 +10,13 @@ import { HiDownload } from "react-icons/hi";
 import { BsFileEarmarkPdf } from "react-icons/bs";
 import ReactCompareImage from "react-compare-image";
 import ServiceFaq from "./Accordion/ServiceFaq";
+
+const wedgetIcon = "/images/widget-icon.png";
+const projectDetailsIcon = "/images/sidber-icon.png";
+const projectDetailsIcon2 = "/images/sidber-icon2.png";
+const projectDetailsThumb = "/images/sidber-thumb.png";
+const compareImg = "/images/sidber-img2.png";
+const compareImg2 = "/images/sidber-img.png";
 
 const ServiceDetails3 = () => {
   return (

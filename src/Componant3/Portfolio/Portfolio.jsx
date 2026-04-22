@@ -1,11 +1,12 @@
 /* eslint-disable no-unused-vars */
 import { FaArrowRight, FaArrowRightLong, FaLocationDot } from "react-icons/fa6";
-import portfolioThumb from "/images/portfolio-img5.png";
-import portfolioThumb2 from "/images/portfolio-img7.png";
-import portfolioThumb3 from "/images/portfolio-img6.png";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import PortfolioCard from "./PortfolioCard";
+
+const portfolioThumb = "/images/portfolio-img5.png";
+const portfolioThumb2 = "/images/portfolio-img7.png";
+const portfolioThumb3 = "/images/portfolio-img6.png";
 
 const PortfolioData = [
   {

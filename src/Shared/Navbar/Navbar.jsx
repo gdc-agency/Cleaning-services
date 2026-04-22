@@ -8,12 +8,13 @@ import {
   FaXTwitter,
 } from "react-icons/fa6";
 import { BiChevronDown } from "react-icons/bi";
-import Logo from "/images/logo.png";
 import { useState, useEffect } from "react";
 import { IoMdCall, IoMdClose } from "react-icons/io";
 import { VscHeart } from "react-icons/vsc";
 import { BsEnvelope } from "react-icons/bs";
 import { IoLocationOutline, IoSearch } from "react-icons/io5";
+
+const Logo = "/images/logo.png";
 
 const Navbar = () => {
   //sticky

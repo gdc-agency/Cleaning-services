@@ -1,8 +1,9 @@
 import { Link } from "react-router-dom";
-import bannerShape1 from "/images/hero-shape2.png";
-import bannerShape2 from "/images/hero-shape4.png";
-import bannerThumb from "/images/hero-thumb2.png";
 import { FaArrowRightLong } from "react-icons/fa6";
+
+const bannerShape1 = "/images/hero-shape2.png";
+const bannerShape2 = "/images/hero-shape4.png";
+const bannerThumb = "/images/hero-thumb2.png";
 
 const Banner = () => {
   return (

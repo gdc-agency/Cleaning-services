@@ -11,13 +11,14 @@ import {
   FaXTwitter,
 } from "react-icons/fa6";
 import { BiChevronDown } from "react-icons/bi";
-import Logo from "/images/logo.png";
 import { useState, useEffect } from "react";
 import { IoMdCall, IoMdClose } from "react-icons/io";
 import { BsEnvelope } from "react-icons/bs";
 import { IoSearch } from "react-icons/io5";
 import { TbGridDots } from "react-icons/tb";
 import { TfiLocationPin } from "react-icons/tfi";
+
+const Logo = "/images/logo.png";
 
 const Navbar = () => {
   //sticky

@@ -1,12 +1,13 @@
 import { useState } from "react";
 import FsLightbox from "fslightbox-react";
 import { FaArrowRightLong, FaCircleCheck } from "react-icons/fa6";
-import aboutThumb from "/images/about-thumb.png";
-import aboutShape from "/images/about-shape2.png";
-import icon from "/images/counter-icon.png";
 import { Link } from "react-router-dom";
 import CountUp from "react-countup";
 import { CiPlay1 } from "react-icons/ci";
+
+const aboutThumb = "/images/about-thumb.png";
+const aboutShape = "/images/about-shape2.png";
+const icon = "/images/counter-icon.png";
 
 const About = () => {
   const [toggler, setToggler] = useState(false);

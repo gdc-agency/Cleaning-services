@@ -1,8 +1,9 @@
 import { FaArrowRightLong } from "react-icons/fa6";
-import boxImg from "/images/feature-icon.png";
-import boxImg3 from "/images/feature-icon3.png";
-import WhyChooseShape from "/images/contact-shape.png";
 import { Link } from "react-router-dom";
+
+const boxImg = "/images/feature-icon.png";
+const boxImg3 = "/images/feature-icon3.png";
+const WhyChooseShape = "/images/contact-shape.png";
 
 const WhyChoose = () => {
   return (

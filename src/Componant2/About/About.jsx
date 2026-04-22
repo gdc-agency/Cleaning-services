@@ -1,10 +1,11 @@
 import { FaArrowRightLong, FaCircleCheck } from "react-icons/fa6";
-import aboutThumb from "/images/about-thumb2.png";
-import aboutShape from "/images/about-shape3.png";
-import aboutShape2 from "/images/about-shape4.png";
-import icon from "/images/counter-icon.png";
 import { Link } from "react-router-dom";
 import CountUp from "react-countup";
+
+const aboutThumb = "/images/about-thumb2.png";
+const aboutShape = "/images/about-shape3.png";
+const aboutShape2 = "/images/about-shape4.png";
+const icon = "/images/counter-icon.png";
 
 const About = () => {
   return (

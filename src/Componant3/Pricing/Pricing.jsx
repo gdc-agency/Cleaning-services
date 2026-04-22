@@ -1,7 +1,8 @@
 /* eslint-disable no-unused-vars */
-import pricingShape from "/images/pricing-shape.png";
 import { FaCheck } from "react-icons/fa6";
 import PricingCard from "./PricingCard";
+
+const pricingShape = "/images/pricing-shape.png";
 
 const pricingData = [
   {

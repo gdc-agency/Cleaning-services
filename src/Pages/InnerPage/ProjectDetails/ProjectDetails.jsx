@@ -1,11 +1,5 @@
 import { Link } from "react-router-dom";
 import Breadcamp from "../../../Shared/Breadcamp/Breadcamp";
-import profilethumb from "/images/project-det-team-thumb.png";
-import wedgetIcon from "/images/widget-icon.png";
-import projectDetailsIcon from "/images/sidber-icon.png";
-import projectDetailsIcon2 from "/images/sidber-icon2.png";
-import projectDetailsThumb from "/images/sidber-img.png";
-import projectDetailsListThumb from "/images/project-det-thumb.png";
 import {
   FaArrowRight,
   FaArrowRightLong,
@@ -16,6 +10,13 @@ import {
   FaXTwitter,
 } from "react-icons/fa6";
 import { MdEmail } from "react-icons/md";
+
+const profilethumb = "/images/project-det-team-thumb.png";
+const wedgetIcon = "/images/widget-icon.png";
+const projectDetailsIcon = "/images/sidber-icon.png";
+const projectDetailsIcon2 = "/images/sidber-icon2.png";
+const projectDetailsThumb = "/images/sidber-img.png";
+const projectDetailsListThumb = "/images/project-det-thumb.png";
 
 const ProjectDetails = () => {
   return (

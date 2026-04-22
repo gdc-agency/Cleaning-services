@@ -1,13 +1,5 @@
 import { Link } from "react-router-dom";
 import Breadcamp from "../../../Shared/Breadcamp/Breadcamp";
-import blogListImg from "/images/blog-thumb13.png";
-import blogListImg2 from "/images/blog-thumb14.png";
-import blogListImg3 from "/images/blog-thumb15.png";
-import blogListImg4 from "/images/blog-thumb16.png";
-import blogListImg5 from "/images/sidber-img.png";
-import itemthumb from "/images/post1.png";
-import itemthumb2 from "/images/post2.png";
-import itemthumb3 from "/images/post3.png";
 import { IoSearch } from "react-icons/io5";
 import { FaUserCircle } from "react-icons/fa";
 import {
@@ -17,6 +9,15 @@ import {
   FaRegFolderOpen,
 } from "react-icons/fa6";
 import BlogListCard from "./BlogListCard";
+
+const blogListImg = "/images/blog-thumb13.png";
+const blogListImg2 = "/images/blog-thumb14.png";
+const blogListImg3 = "/images/blog-thumb15.png";
+const blogListImg4 = "/images/blog-thumb16.png";
+const blogListImg5 = "/images/sidber-img.png";
+const itemthumb = "/images/post1.png";
+const itemthumb2 = "/images/post2.png";
+const itemthumb3 = "/images/post3.png";
 
 const blogListData = [
   {

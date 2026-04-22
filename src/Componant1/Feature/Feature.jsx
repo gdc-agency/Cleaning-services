@@ -1,6 +1,6 @@
-import boxImg from "/images/feature-icon.png";
-import boxImg2 from "/images/feature-icon2.png";
-import boxImg3 from "/images/feature-icon3.png";
+const boxImg = "/images/feature-icon.png";
+const boxImg2 = "/images/feature-icon2.png";
+const boxImg3 = "/images/feature-icon3.png";
 
 const Feature = () => {
   return (

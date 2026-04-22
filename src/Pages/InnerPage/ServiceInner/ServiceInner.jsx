@@ -1,22 +1,23 @@
 /* eslint-disable no-unused-vars */
 import { FaArrowRightLong, FaCheck } from "react-icons/fa6";
-import serviceThumb from "/images/service-img4.png";
-import serviceThumb2 from "/images/service-img5.png";
-import serviceThumb3 from "/images/service-img6.png";
-import serviceThumb4 from "/images/service-img7.png";
-import serviceThumb5 from "/images/service-img8.png";
-import serviceThumb6 from "/images/service-img9.png";
-import serviceShape from "/images/service-shape.png";
-import serviceIcon from "/images/service-icon.png";
-import serviceIcon2 from "/images/service-icon2.png";
-import serviceIcon3 from "/images/service-icon3.png";
-import serviceIcon4 from "/images/service-icon14.png";
-import serviceIcon5 from "/images/service-icon15.png";
-import serviceIcon6 from "/images/service-icon16.png";
 import ServiceCard from "./ServiceCard";
 import Breadcamp from "../../../Shared/Breadcamp/Breadcamp";
 import Support from "../../../Componant1/Support/Support";
 import Pricing from "../../../Componant1/Pricing/Pricing";
+
+const serviceThumb = "/images/service-img4.png";
+const serviceThumb2 = "/images/service-img5.png";
+const serviceThumb3 = "/images/service-img6.png";
+const serviceThumb4 = "/images/service-img7.png";
+const serviceThumb5 = "/images/service-img8.png";
+const serviceThumb6 = "/images/service-img9.png";
+const serviceShape = "/images/service-shape.png";
+const serviceIcon = "/images/service-icon.png";
+const serviceIcon2 = "/images/service-icon2.png";
+const serviceIcon3 = "/images/service-icon3.png";
+const serviceIcon4 = "/images/service-icon14.png";
+const serviceIcon5 = "/images/service-icon15.png";
+const serviceIcon6 = "/images/service-icon16.png";
 
 const serviceData = [
   {

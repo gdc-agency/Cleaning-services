@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom";
-import bannerShape1 from "/images/hero-shape2.png";
-import bannerShape2 from "/images/hero-shape.png";
 import { FaArrowRightLong } from "react-icons/fa6";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import BannerNavigation from "./BannerNavigation";
+
+const bannerShape1 = "/images/hero-shape2.png";
+const bannerShape2 = "/images/hero-shape.png";
 
 const Banner = () => {
   const settings = {

@@ -1,12 +1,13 @@
 /* eslint-disable no-unused-vars */
-import testiImg from "/images/testi-thumb-2.png";
-import testiImg2 from "/images/testi-thumb.png";
-import testiIcon from "/images/testi-icon2.png";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/pagination";
 import { MdOutlineStarPurple500 } from "react-icons/md";
 import TestimonialCard from "./TestimonialCard";
+
+const testiImg = "/images/testi-thumb-2.png";
+const testiImg2 = "/images/testi-thumb.png";
+const testiIcon = "/images/testi-icon2.png";
 
 const testiData = [
   {

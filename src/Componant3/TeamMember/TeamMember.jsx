@@ -1,9 +1,10 @@
-import teamThumb from "/images/team-thumb5.png";
-import teamThumb2 from "/images/team-thumb6.png";
-import teamThumb3 from "/images/team-thumb7.png";
-import teamThumb4 from "/images/team-thumb8.png";
 import TeamCard from "./TeamCard";
 import { FaLinkedinIn, FaPinterestP, FaXTwitter } from "react-icons/fa6";
+
+const teamThumb = "/images/team-thumb5.png";
+const teamThumb2 = "/images/team-thumb6.png";
+const teamThumb3 = "/images/team-thumb7.png";
+const teamThumb4 = "/images/team-thumb8.png";
 
 const teamData = [
   {

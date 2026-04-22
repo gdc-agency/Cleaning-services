@@ -1,8 +1,9 @@
 /* eslint-disable no-unused-vars */
-import featureIcon from "/images/feature-icon-4.png";
-import featureIcon2 from "/images/feature-icon-5.png";
-import featureIcon3 from "/images/feature-icon-6.png";
 import FeatureCard from "./FeatureCard";
+
+const featureIcon = "/images/feature-icon-4.png";
+const featureIcon2 = "/images/feature-icon-5.png";
+const featureIcon3 = "/images/feature-icon-6.png";
 
 const processData = [
   {

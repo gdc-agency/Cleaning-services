@@ -1,17 +1,18 @@
 /* eslint-disable no-unused-vars */
 import { FaAngleRight, FaArrowRightLong } from "react-icons/fa6";
-import blogThumb from "/images/blog-thumb.png";
-import blogThumb2 from "/images/blog-thumb2.png";
-import blogThumb3 from "/images/blog-thumb3.png";
-import blogThumb4 from "/images/blog-thumb3.png";
-import blogThumb5 from "/images/blog-thumb7.png";
-import blogThumb6 from "/images/blog-thumb8.png";
-import blogThumb7 from "/images/blog-thumb9.png";
-import blogThumb8 from "/images/blog-thumb10.png";
-import blogThumb9 from "/images/blog-thumb11.png";
 import BlogCard from "./BlogCard";
 import { Link } from "react-router-dom";
 import Breadcamp from "../../../Shared/Breadcamp/Breadcamp";
+
+const blogThumb = "/images/blog-thumb.png";
+const blogThumb2 = "/images/blog-thumb2.png";
+const blogThumb3 = "/images/blog-thumb3.png";
+const blogThumb4 = "/images/blog-thumb3.png";
+const blogThumb5 = "/images/blog-thumb7.png";
+const blogThumb6 = "/images/blog-thumb8.png";
+const blogThumb7 = "/images/blog-thumb9.png";
+const blogThumb8 = "/images/blog-thumb10.png";
+const blogThumb9 = "/images/blog-thumb11.png";
 
 const blogData = [
   {

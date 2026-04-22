@@ -1,10 +1,11 @@
 /* eslint-disable no-unused-vars */
-import processIcon from "/images/work-icon.png";
-import processIcon2 from "/images/work-icon2.png";
-import processIcon3 from "/images/work-icon3.png";
-import processShape from "/images/work-shape3.png";
-import processShape2 from "/images/work-shape4.png";
 import ProcessCard from "./ProcessCard";
+
+const processIcon = "/images/work-icon.png";
+const processIcon2 = "/images/work-icon2.png";
+const processIcon3 = "/images/work-icon3.png";
+const processShape = "/images/work-shape3.png";
+const processShape2 = "/images/work-shape4.png";
 
 const processData = [
   {

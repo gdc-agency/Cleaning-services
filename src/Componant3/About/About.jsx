@@ -1,9 +1,10 @@
 import { FaArrowRightLong } from "react-icons/fa6";
-import aboutThumb from "/images/about-thumb3.png";
-import aboutShape from "/images/about-shape5.png";
-import aboutIcon from "/images/about-icon.png";
-import aboutIcon2 from "/images/about-icon2.png";
 import { Link } from "react-router-dom";
+
+const aboutThumb = "/images/about-thumb3.png";
+const aboutShape = "/images/about-shape5.png";
+const aboutIcon = "/images/about-icon.png";
+const aboutIcon2 = "/images/about-icon2.png";
 
 const About = () => {
   return (

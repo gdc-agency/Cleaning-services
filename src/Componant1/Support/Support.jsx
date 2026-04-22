@@ -1,6 +1,7 @@
 import { MdPhone } from "react-icons/md";
 import { Link } from "react-router-dom";
-import supportShape from "/images/address-thumb.png";
+
+const supportShape = "/images/address-thumb.png";
 
 const Support = () => {
   return (

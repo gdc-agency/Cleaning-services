@@ -1,8 +1,9 @@
 import { useState } from "react";
 import FsLightbox from "fslightbox-react";
 import { IoPlayOutline } from "react-icons/io5";
-import appointmentThumb from "/images/appointment-thumb.jpg";
 import { FaArrowRightLong } from "react-icons/fa6";
+
+const appointmentThumb = "/images/appointment-thumb.jpg";
 
 const Appointment = () => {
   const [toggler, setToggler] = useState(false);

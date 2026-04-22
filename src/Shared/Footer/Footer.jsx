@@ -1,9 +1,4 @@
 import { Link } from "react-router-dom";
-import callImg from "/images/subscribe-icon.png";
-import footerLogo from "/images/footer-logo.png";
-import blogThumb from "/images/footer-thumb.png";
-import blogThumb2 from "/images/footer-thumb2.png";
-import footerShape from "/images/footer-shape.png";
 import {
   FaChevronRight,
   FaFacebookF,
@@ -14,6 +9,12 @@ import {
 import { IoLocationOutline } from "react-icons/io5";
 import { FiPhoneCall } from "react-icons/fi";
 import { HiOutlineMail } from "react-icons/hi";
+
+const callImg = "/images/subscribe-icon.png";
+const footerLogo = "/images/footer-logo.png";
+const blogThumb = "/images/footer-thumb.png";
+const blogThumb2 = "/images/footer-thumb2.png";
+const footerShape = "/images/footer-shape.png";
 
 const Footer = () => {
   return (

@@ -1,18 +1,19 @@
 /* eslint-disable no-unused-vars */
-import testiImg from "/images/testi-thumb-3.png";
-import testiImg2 from "/images/testi-thumb-4.png";
-import testiImg3 from "/images/testi-thumb-5.png";
-import testiShape from "/images/testi-shape4.png";
-import counterIcon from "/images/counter-icon2.png";
-import counterIcon2 from "/images/counter-icon3.png";
-import counterIcon3 from "/images/counter-icon4.png";
-import counterIcon4 from "/images/counter-icon5.png";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { MdOutlineStarPurple500 } from "react-icons/md";
 import { BiSolidQuoteRight } from "react-icons/bi";
 import TestimonialNavigation from "./TestimonialNavigation";
 import TestiCounter from "./TestiCounter";
 import TestimonialCard from "./TestimonialCard";
+
+const testiImg = "/images/testi-thumb-3.png";
+const testiImg2 = "/images/testi-thumb-4.png";
+const testiImg3 = "/images/testi-thumb-5.png";
+const testiShape = "/images/testi-shape4.png";
+const counterIcon = "/images/counter-icon2.png";
+const counterIcon2 = "/images/counter-icon3.png";
+const counterIcon3 = "/images/counter-icon4.png";
+const counterIcon4 = "/images/counter-icon5.png";
 
 const testiData = [
   {

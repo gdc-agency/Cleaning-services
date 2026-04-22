@@ -1,5 +1,6 @@
 import PricingAccordion from "./PricingAccordion";
-import pricingFaqImg from "/images/faq-thumb.png";
+
+const pricingFaqImg = "/images/faq-thumb.png";
 
 const PricingFaq = () => {
   //  All Faqs and  answers.

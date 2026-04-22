@@ -1,12 +1,13 @@
 import { FaArrowRightLong } from "react-icons/fa6";
 import Breadcamp from "../../../Shared/Breadcamp/Breadcamp";
-import teamInnerThumb from "/images/team-thumb9.png";
-import teamInnerThumb2 from "/images/team-thumb10.png";
-import teamInnerThumb3 from "/images/team-thumb11.png";
-import teamInnerThumb4 from "/images/team-thumb12.png";
-import teamInnerThumb5 from "/images/team-thumb13.png";
-import teamInnerThumb6 from "/images/team-thumb14.png";
 import TeamInnerCard from "./TeamInnerCard";
+
+const teamInnerThumb = "/images/team-thumb9.png";
+const teamInnerThumb2 = "/images/team-thumb10.png";
+const teamInnerThumb3 = "/images/team-thumb11.png";
+const teamInnerThumb4 = "/images/team-thumb12.png";
+const teamInnerThumb5 = "/images/team-thumb13.png";
+const teamInnerThumb6 = "/images/team-thumb14.png";
 
 const TeamInnerData = [
   {

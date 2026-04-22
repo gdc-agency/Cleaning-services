@@ -1,16 +1,17 @@
 import { FaArrowRightLong } from "react-icons/fa6";
 import Breadcamp from "../../../Shared/Breadcamp/Breadcamp";
 import TestimonialInnerCard from "./TestimonialInnerCard";
-import testiImg from "/images/testi-thumb.png";
-import testiImg2 from "/images/testi-thumb-2.png";
-import testiImg3 from "/images/testi-thumb-6.png";
-import testiImg4 from "/images/testi-thumb-7.png";
-import testiImg5 from "/images/testi-thumb-8.png";
-import testiImg6 from "/images/testi-thumb-9.png";
-import testiImg7 from "/images/testi-thumb-10.png";
-import testiImg8 from "/images/testi-thumb-11.png";
-import testiImg9 from "/images/testi-thumb-12.png";
 import { MdOutlineStarPurple500 } from "react-icons/md";
+
+const testiImg = "/images/testi-thumb.png";
+const testiImg2 = "/images/testi-thumb-2.png";
+const testiImg3 = "/images/testi-thumb-6.png";
+const testiImg4 = "/images/testi-thumb-7.png";
+const testiImg5 = "/images/testi-thumb-8.png";
+const testiImg6 = "/images/testi-thumb-9.png";
+const testiImg7 = "/images/testi-thumb-10.png";
+const testiImg8 = "/images/testi-thumb-11.png";
+const testiImg9 = "/images/testi-thumb-12.png";
 
 const TestimonialInner = () => {
   return (
